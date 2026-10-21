@@ -15,7 +15,7 @@ This repository contains general command line tools for local web development. T
 
 | Package      | Version  |
 | ------------ | -------- |
-| php          | v8.4.26  |
+| php          | v8.4.27  |
 | node         | v24.18.1 |
 | npm          | v11.21.0 |
 | pnpm         | v12.10.1 |
@@ -23,7 +23,7 @@ This repository contains general command line tools for local web development. T
 | browser-sync | v3.0.4   |
 | composer     | v2.10.3  |
 | wp-cli       | v2.12.0  |
-| mysql-client | v11.8.8  |
+| mysql-client | v11.8.9  |
 | imagemagick  | v7.1.2   |
 
 ## PHP extensions
