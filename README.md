@@ -4,7 +4,7 @@ This repository contains general command line tools for local web development. T
 
 ## Linux:
 
-- alpine:3.24.2
+- alpine:3.25.0
 
 ## CLI User:
 
@@ -15,15 +15,15 @@ This repository contains general command line tools for local web development. T
 
 | Package      | Version  |
 | ------------ | -------- |
-| php          | v8.4.27  |
-| node         | v24.18.1 |
-| npm          | v11.21.0 |
-| pnpm         | v12.10.1 |
-| zsh          | v5.9     |
+| php          | v8.4.28  |
+| node         | v26.15.0 |
+| npm          | v12.2.3  |
+| pnpm         | v12.27.0 |
+| zsh          | v5.9.2   |
 | browser-sync | v3.0.4   |
-| composer     | v2.10.3  |
-| wp-cli       | v2.12.0  |
-| mysql-client | v11.8.9  |
+| composer     | v2.11.4  |
+| wp-cli       | v3.0.1   |
+| mysql-client | v11.8.10 |
 | imagemagick  | v7.1.2   |
 
 ## PHP extensions
